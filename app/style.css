@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-poppins: var(--font-poppins);
+  --font-raleway: var(--font-raleway);
+  --font-roboto: var(--font-roboto);
+}
+
+.ppp {
+  background-image: linear-gradient(to left bottom, green, gray);
+
+}
+
+.box {
+  box-shadow: 0 1.6px 3.6px 0 rgb(0 0 0 / 13%), 0 0.3px 0.9px 0 rgb(0 0 0 / 11%);
+
+
+
+}
